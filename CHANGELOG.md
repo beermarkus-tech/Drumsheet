@@ -4,6 +4,12 @@ Build numbers shown in the app header (`Build NN`), counting up after each
 completed unit of work. Each build is pushed to the working branch so
 GitHub Pages redeploys and it's directly testable as the installed PWA.
 
+## Build 27
+
+- **New app icon:** a drum with crossed sticks instead of the step-sequencer
+  grid. `icons/icon.svg` is the source of the two PNGs. The PNGs have new
+  file names so that installed apps notice the changed icon.
+
 ## Build 26
 
 - **Ctrl++** (also Ctrl+= and numpad +) inserts an empty row below the

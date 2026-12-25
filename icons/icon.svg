@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Source of drum-192.png / drum-512.png. Everything stays inside the
+       maskable safe zone (circle of radius 205 around the center). -->
+  <rect width="512" height="512" fill="#2c3e50"/>
+  <!-- shell -->
+  <path d="M112 236V352A144 50 0 0 0 400 352V236Z" fill="#3498db"/>
+  <!-- tension cords -->
+  <path d="M118 262L160 382L208 282L256 398L304 282L352 382L394 262" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>
+  <!-- bottom and top hoop -->
+  <path d="M112 338V346A144 50 0 0 0 400 346V338" fill="none" stroke="#fff" stroke-width="24"/>
+  <path d="M112 236V250A144 50 0 0 0 400 250V236Z" fill="#fff" stroke="#fff" stroke-width="24" stroke-linejoin="round"/>
+  <!-- drum head -->
+  <ellipse cx="256" cy="236" rx="144" ry="50" fill="#f4f4f9" stroke="#fff" stroke-width="24"/>
+  <ellipse cx="256" cy="236" rx="134" ry="42" fill="#d5dfe8"/>
+  <!-- sticks: dark outline separates them where they cross -->
+  <g stroke-linecap="round">
+    <path d="M382 112L218 232" stroke="#2c3e50" stroke-width="32"/>
+    <ellipse cx="214" cy="235" rx="19" ry="13" transform="rotate(-36 214 235)" fill="#f5b041" stroke="#2c3e50" stroke-width="14"/>
+    <path d="M382 112L218 232" stroke="#f5b041" stroke-width="18"/>
+    <ellipse cx="214" cy="235" rx="19" ry="13" transform="rotate(-36 214 235)" fill="#f5b041"/>
+    <path d="M130 112L294 232" stroke="#2c3e50" stroke-width="32"/>
+    <ellipse cx="298" cy="235" rx="19" ry="13" transform="rotate(36 298 235)" fill="#f5b041" stroke="#2c3e50" stroke-width="14"/>
+    <path d="M130 112L294 232" stroke="#f5b041" stroke-width="18"/>
+    <ellipse cx="298" cy="235" rx="19" ry="13" transform="rotate(36 298 235)" fill="#f5b041"/>
+  </g>
+</svg>
